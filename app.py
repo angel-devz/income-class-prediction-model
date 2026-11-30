@@ -93,13 +93,18 @@ footer {
 
 
 # ---------------- LOAD SAVED FILES ----------------
-@st.cache_resource
+@st.cache_resource(
+    show_spinner="Loading the model... the first run trains it, which takes about a minute."
+)
 def load_artifacts():
     model_path = BASE_DIR / "model.pkl"
     encoder_path = BASE_DIR / "encoders.pkl"
 
     if not model_path.exists():
-        raise FileNotFoundError("model.pkl is missing.")
+        # model.pkl is too large for GitHub, so train it on the first run.
+        # trainmodel.py saves both model.pkl and encoders.pkl.
+        import runpy
+        runpy.run_path(str(BASE_DIR / "trainmodel.py"))
 
     if not encoder_path.exists():
         raise FileNotFoundError(
