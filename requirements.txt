@@ -1,5 +1,4 @@
-streamlit>=1.40
+streamlit>=1.49
 pandas>=2.0
 numpy>=1.26
-# model.pkl was saved with scikit-learn 1.9.1; keep the same version so the pickle loads correctly
 scikit-learn==1.9.1

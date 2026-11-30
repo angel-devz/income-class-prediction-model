@@ -1,0 +1,17 @@
+# Trained model (~117 MB, too large for GitHub) — regenerate with: python trainmodel.py
+model.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

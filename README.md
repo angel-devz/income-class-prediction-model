@@ -1,4 +1,3 @@
-# Income_Class_Prediction
 # 💰 Income Class Prediction System
 
 ## Turning Census Attributes into Meaningful Income Insights
@@ -16,7 +15,7 @@ Rather than focusing solely on prediction, the project emphasizes the complete m
 - Trained and evaluated multiple classification models.
 - Achieved the strongest performance using a Random Forest Classifier.
 - Designed an interactive Streamlit application for real-time predictions.
-- Integrated a multi-page user interface with a motivational landing screen and prediction dashboard.
+- Integrated a multi-page user interface with an overview page, prediction dashboard and dataset explorer.
 - Version controlled and published through GitHub.
 
 ---
@@ -68,9 +67,11 @@ After comparative evaluation, Random Forest delivered the most reliable performa
 
 | Model | Accuracy |
 |---------|----------|
-| Logistic Regression | 81.36% |
-| Decision Tree | 85.69% |
-| Random Forest | 86.19% |
+| Logistic Regression | 82.59% |
+| Decision Tree | 81.77% |
+| Random Forest | 86.20% |
+
+Accuracy is measured on a 20% hold-out test split (`random_state=42`). Running `python trainmodel.py` trains all three models, prints this comparison and saves the Random Forest.
 
 The Random Forest model demonstrated the best balance between predictive capability and generalization.
 
@@ -131,14 +132,14 @@ An intuitive interface where users can:
 ## Project Structure
 
 ```text
-Income_Class_Prediction/
+income-class-prediction-model/
 │
 ├── data/
 │   ├── adult.data        # Adult Census training data
 │   └── adult.names       # Dataset description
 │
 ├── app.py                # Streamlit application
-├── trainmodel.py         # Trains the model and saves model.pkl + encoders.pkl
+├── trainmodel.py         # Compares models, saves model.pkl + encoders.pkl
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
@@ -154,13 +155,13 @@ Income_Class_Prediction/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Harshita29Singh/Income_Class_Prediction.git
+git clone https://github.com/angel-devz/income-class-prediction-model.git
 ```
 
 Move into the project directory:
 
 ```bash
-cd Income_Class_Prediction
+cd income-class-prediction-model
 ```
 
 Install dependencies:
@@ -197,9 +198,9 @@ This project reflects practical experience in:
 
 ---
 
-## Developer
+## Developers
 
-**Harshita Singh**
+**Harshita Singh** · **Angel Lakra**
 
 B.Tech — Computer Science & Engineering (Artificial Intelligence & Machine Learning)
 
