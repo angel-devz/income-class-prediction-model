@@ -2,6 +2,8 @@
 
 ## Turning Census Attributes into Meaningful Income Insights
 
+🔗 **Live Demo:** https://incomeclassprediction.streamlit.app/
+
 This project explores how demographic, educational, and employment-related attributes can be leveraged to predict an individual's income category. Built using machine learning and presented through an interactive Streamlit interface, the system classifies whether a person's annual income is likely to exceed $50K based on patterns learned from census data.
 
 Rather than focusing solely on prediction, the project emphasizes the complete machine learning workflow — from data preparation and feature engineering to model training, evaluation, and user-facing deployment.
@@ -142,6 +144,8 @@ income-class-prediction-model/
 ├── trainmodel.py         # Compares models, saves model.pkl + encoders.pkl
 ├── requirements.txt
 ├── README.md
+├── .streamlit/
+│   └── config.toml       # Light theme for the app
 ├── .gitignore
 │
 ├── model.pkl             # Trained Random Forest (not in Git, ~117 MB)
@@ -170,7 +174,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Train the model (needed after cloning, because `model.pkl` is too large for GitHub and is listed in `.gitignore`):
+Train the model (optional: `model.pkl` is too large for GitHub and is listed in `.gitignore`, so if it is missing the app trains it automatically on its first run):
 
 ```bash
 python trainmodel.py
